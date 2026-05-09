@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sandra Refeições</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-orange-50 min-h-screen">
+
+  <div class="max-w-6xl mx-auto p-4 md:p-8">
+
+    <div class="bg-orange-600 text-white rounded-3xl p-8 shadow-2xl text-center">
+      <h1 class="text-5xl font-black">Sandra Refeições</h1>
+      <p class="mt-2 text-lg">Produção diária de almoço 🍛</p>
+    </div>
+
+    <div class="grid lg:grid-cols-2 gap-8 mt-8">
+
+      <div class="bg-white rounded-3xl shadow-xl p-6">
+        <h2 class="text-3xl font-bold text-orange-600 mb-6">
+          Escolha os Itens
+        </h2>
+
+        <div id="cardapio" class="grid grid-cols-1 sm:grid-cols-2 gap-4"></div>
+      </div>
+
+      <div class="bg-white rounded-3xl shadow-xl p-6">
+        <h2 class="text-3xl font-bold text-orange-600 mb-6">
+          Dados do Cliente
+        </h2>
+
+        <div class="space-y-4">
+
+          <input
+            id="nome"
+            type="text"
+            placeholder="Nome do cliente"
+            class="w-full border-2 border-orange-200 rounded-2xl p-4"
+          />
+
+          <input
+            id="telefone"
+            type="tel"
+            placeholder="Telefone"
+            class="w-full border-2 border-orange-200 rounded-2xl p-4"
+          />
+
+          <select
+            id="tipo"
+            class="w-full border-2 border-orange-200 rounded-2xl p-4"
+            onchange="toggleEndereco()"
+          >
+            <option>Entrega</option>
+            <option>Retirada</option>
+          </select>
+
+          <textarea
+            id="endereco"
+            placeholder="Digite o endereço completo"
+            rows="4"
+            class="w-full border-2 border-orange-200 rounded-2xl p-4"
+          ></textarea>
+
+          <select
+            id="pagamento"
+            class="w-full border-2 border-orange-200 rounded-2xl p-4"
+          >
+            <option>Pix</option>
+            <option>Crédito</option>
+            <option>Débito</option>
+          </select>
